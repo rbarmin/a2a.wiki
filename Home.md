@@ -1,7 +1,10 @@
 ## Урок 1. Сбор требований к архитектуре
+https://akiselev87.wordpress.com/2011/07/14/%D0%BD%D0%B0%D1%82%D0%B0%D0%BB%D1%8C%D1%8F-%D0%B6%D0%B5%D0%BB%D0%BD%D0%BE%D0%B2%D0%B0-%D0%BD%D0%B5%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%82%D1%80/
+
 * [Требования](https://github.com/rbarmin/a2a/wiki/%D0%A2%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F)
 ## Урок 2. Декомпозиция на микросервисы
 https://mcs.mail.ru/blog/26-osnovnyh-patternov-mikroservisnoj-razrabotki
+https://habr.com/ru/companies/jugru/articles/440772/
 
 ![image](https://github.com/user-attachments/assets/1623ad0a-e966-43cc-a617-4c2553fac241)
 ![image](https://github.com/user-attachments/assets/13685ac5-28e3-4690-98ca-c192108a92a3)
