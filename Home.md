@@ -10,3 +10,5 @@ https://habr.com/ru/companies/jugru/articles/440772/
 ![image](https://github.com/user-attachments/assets/13685ac5-28e3-4690-98ca-c192108a92a3)
 ![image](https://github.com/user-attachments/assets/62c6db9a-3ac0-49c3-8cf9-00c9746ec62f)
 
+[Схема DDD](https://github.com/rbarmin/a2a/wiki/DDD)
+
