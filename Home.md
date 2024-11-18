@@ -15,4 +15,6 @@ https://habr.com/ru/companies/jugru/articles/440772/
 ![image](https://github.com/user-attachments/assets/cd898d5c-9f58-445a-a9e1-96a9a46b7e11)
 ![image](https://github.com/user-attachments/assets/a4f60b8d-0af7-4591-aadb-1d3efd61deb3)
 
+[БД](https://github.com/rbarmin/a2a/wiki/%D0%91%D0%94)
+
 
