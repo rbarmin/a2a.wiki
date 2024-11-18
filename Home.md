@@ -17,4 +17,7 @@ https://habr.com/ru/companies/jugru/articles/440772/
 
 [БД](https://github.com/rbarmin/a2a/wiki/%D0%91%D0%94)
 
+## Урок 4. HLD
+Примеры: https://systemdesignschool.io/problems/ticketmaster/solution
+
 
