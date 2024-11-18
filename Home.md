@@ -11,4 +11,8 @@ https://habr.com/ru/companies/jugru/articles/440772/
 ![image](https://github.com/user-attachments/assets/62c6db9a-3ac0-49c3-8cf9-00c9746ec62f)
 
 [Схема DDD](https://github.com/rbarmin/a2a/wiki/DDD)
+## Урок 3. Выбор БД
+![image](https://github.com/user-attachments/assets/cd898d5c-9f58-445a-a9e1-96a9a46b7e11)
+![image](https://github.com/user-attachments/assets/a4f60b8d-0af7-4591-aadb-1d3efd61deb3)
+
 
