@@ -38,13 +38,20 @@ Content-Type: application/json
 | status            | string  | Статус заказа (например, "в ожидании", "в пути", "завершен"). |
 | estimated_arrival  | string  | Ожидаемое время прибытия.       |
 
-### Пример запроса
+### Пример ответа
 ```json
-POST /api/orders
-Content-Type: application/json
 {
   "order_id": "123456",
   "status": "в пути",
   "estimated_arrival": "2023-10-01T10:15:00Z"
 }
 ```
+## Коды ошибок для создания заказа
+
+| Код состояния | Описание                       |
+|---------------|--------------------------------|
+| `400`         | Bad Request                    |
+| `401`         | Unauthorized                   |
+| `403`         | Forbidden                      |
+| `404`         | Not Found                      |
+| `500`         | Internal Server Error          |
