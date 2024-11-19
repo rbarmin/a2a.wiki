@@ -17,10 +17,9 @@
 | `payment_method` | string  | нет          | Метод оплаты (например, "наличные", "карта"). |
 
 ### Пример запроса
-
+```json
 POST /api/orders
 Content-Type: application/json
-```json
 {
   "pickup_location": "ул. Ленина, 1",
   "dropoff_location": "ул. Пушкина, 2",
