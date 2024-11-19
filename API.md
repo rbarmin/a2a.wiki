@@ -20,7 +20,7 @@
 
 POST /api/orders
 Content-Type: application/json
-'''json
+```json
 {
   "pickup_location": "ул. Ленина, 1",
   "dropoff_location": "ул. Пушкина, 2",
@@ -29,6 +29,7 @@ Content-Type: application/json
   "car_type": "эконом",
   "payment_method": "карта"
 }
+```
 
 ### Выходные параметры 
 
