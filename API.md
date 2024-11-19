@@ -1,6 +1,6 @@
 # REST API для создания заказа такси
 
-## Метод: `POST /api/taxi/orders`
+## Метод: `POST /api/orders`
 
 ### Описание
 Создает новый заказ такси.
@@ -18,8 +18,7 @@
 
 ### Пример запроса
 
-```json
-POST /api/taxi/orders
+POST /api/orders
 Content-Type: application/json
 
 {
