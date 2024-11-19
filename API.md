@@ -37,3 +37,14 @@ Content-Type: application/json
 | order_id          | string  | Уникальный идентификатор заказа.  |
 | status            | string  | Статус заказа (например, "в ожидании", "в пути", "завершен"). |
 | estimated_arrival  | string  | Ожидаемое время прибытия.       |
+
+### Пример запроса
+```json
+POST /api/orders
+Content-Type: application/json
+{
+  "order_id": "123456",
+  "status": "в пути",
+  "estimated_arrival": "2023-10-01T10:15:00Z"
+}
+```
